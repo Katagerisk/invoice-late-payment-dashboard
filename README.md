@@ -1,2 +1,17 @@
-# invoice-late-payment-dashboard
-Late payment analysis using Snowflake, SQL and Power BI
+# Invoice Late Payment Dashboard
+A learning project using Snowflake, SQL and Power BI.
+
+![Dashboard](Dashboard.png)
+
+## Data
+[IBM Late Payment Histories (Kaggle)](https://www.kaggle.com/datasets/hhenry/finance-factoring-ibm-late-payment-histories)
+
+## Steps
+1. Uploaded the CSV to a Snowflake stage
+2. Loaded it into a table with COPY INTO
+3. Imported the table into Power BI and created DAX measures
+
+## Findings
+- 35.6% of 2,466 invoices were paid late
+- Disputed invoices were late far more often: 68% vs 26%
+- The late rate generally fell, but rose again at the end
