@@ -15,3 +15,8 @@ A learning project using Snowflake, SQL and Power BI.
 - 35.6% of 2,466 invoices were paid late
 - Disputed invoices were late far more often: 68% vs 26%
 - The late rate generally fell, but rose again at the end
+
+## Late payers
+![Late payers](late_payers.png)
+
+The top five customers by amount paid late account for 8,484.42 across 114 late invoices.
