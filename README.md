@@ -17,6 +17,6 @@ A learning project using Snowflake, SQL and Power BI.
 - The late rate generally fell, but rose again at the end
 
 ## Late payers
-![Late payers](late_payers.png)
+![Late payers](Late_Payers.png)
 
 The top five customers by amount paid late account for 8,484.42 across 114 late invoices.
