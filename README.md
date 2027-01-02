@@ -20,3 +20,8 @@ A learning project using Snowflake, SQL and Power BI.
 ![Late payers](Late_Payers.png)
 
 The top five customers by amount paid late account for 8,484.42 across 114 late invoices.
+
+## Streamlit app
+![Streamlit app](streamlit_app.png)
+
+A small app in Snowflake that shows total and late invoices by dispute status.
